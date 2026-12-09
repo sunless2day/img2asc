@@ -54,7 +54,7 @@ img2asc <path_to_image> <image_width>
 
 ## Library
 
-in case anyone was more interested in the library than the CLI tool itself...
+in case anyone was interested in the library more than the CLI tool itself...
 
 add it to your project:
 
