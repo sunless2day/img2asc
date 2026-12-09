@@ -10,7 +10,7 @@ it also ships a flexible (and undocumented) library that handles all the machine
 
 ## Installation
 
-as always, you need the [Rust toolchain](https://rust-lang.org/tools/install/) installed on your machine.
+as always, you need the [Rust toolchain](https://rustup.rs/) installed on your machine.
 
 then just clone the repo and install the package (make sure cargo's binary folder (usually `~/.cargo/bin`) is in your `$PATH`)
 
