@@ -1,3 +1,4 @@
+pub use image::ImageError;
 use image::{GrayImage, ImageReader, ImageResult, imageops::FilterType};
 
 pub const CHAR_ASPECT: f64 = 0.45;
@@ -5,8 +6,9 @@ pub const CHAR_ASPECT: f64 = 0.45;
 pub const RAMP: &[char] = &[' ', '░', '▒', '▓', '█'];
 
 pub fn load(path: &str, width: u32, char_aspect: f64) -> ImageResult<GrayImage> {
-    let img = ImageReader::open(path)?.decode()?;
+    let img = ImageReader::open(path)?.with_guessed_format()?.decode()?;
 
+    // new_height = new_width * (old_height / old_width) * character_aspect (formula to preserve the ratio)
     let height = (width as f64 * (img.height() as f64 / img.width() as f64) * char_aspect)
         .round()
         .max(1.0);
