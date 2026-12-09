@@ -38,7 +38,7 @@ fn main() -> ExitCode {
             eprintln!("{RED}ERROR:{RESET} {e}");
             if matches!(e, img2asc::ImageError::Unsupported(_)) {
                 eprintln!(
-                    "{GREEN}supported file formats: {BLUE}png{DEFAULT}, {BLUE}jpeg{DEFAULT}, {BLUE}gif {DEFAULT}and {BLUE}webp{DEFAULT}.{RESET}"
+                    "{GREEN}supported file formats: {BLUE}png{DEFAULT}, {BLUE}jpg{DEFAULT}/{BLUE}jpeg{DEFAULT}, {BLUE}gif {DEFAULT}and {BLUE}webp{DEFAULT}.{RESET}"
                 );
             }
             ExitCode::FAILURE

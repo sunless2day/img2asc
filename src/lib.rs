@@ -1,7 +1,7 @@
 pub use image::ImageError;
 use image::{GrayImage, ImageReader, ImageResult, imageops::FilterType};
 
-pub const CHAR_ASPECT: f64 = 0.45;
+pub const CHAR_ASPECT: f64 = 0.43;
 
 pub const RAMP: &[char] = &[' ', '░', '▒', '▓', '█'];
 
