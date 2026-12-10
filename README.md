@@ -8,16 +8,6 @@ it also ships a flexible (and barely documented) library that handles all the ma
 
 ---
 
-## Example
-
-### running `img2asc example/mikucatgirl.jpg 210`:
-
-| original                                                                                            | output                                                                                                               |
-| --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| <img src="./example/mikucatgirl.jpg" alt="if you're not seeing this, it's miku as a cat" width=300> | <img src="./example/mikucatgirl2asc.png" alt="same as the original but in ascii art. trust me, it worked" width=300> |
-
----
-
 ## Installation
 
 as always, you need the [Rust toolchain](https://rustup.rs/) installed on your machine.
@@ -49,6 +39,16 @@ img2asc <path_to_image> <image_width>
 2. the second is the width of the output, in characters. don't worry, the height is worked out for you so the image keeps roughly its original proportions.
 
 > beware that a smaller width means a lower resolution.
+
+---
+
+## Example
+
+### running `img2asc example/mikucatgirl.jpg 210`:
+
+| original                                                                                            | output                                                                                                               |
+| --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| <img src="./example/mikucatgirl.jpg" alt="if you're not seeing this, it's miku as a cat" width=300> | <img src="./example/mikucatgirl2asc.png" alt="same as the original but in ascii art. trust me, it worked" width=300> |
 
 ---
 
