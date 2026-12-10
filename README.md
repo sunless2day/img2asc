@@ -107,4 +107,4 @@ fn main() -> Result<(), img2asc::ImageError> {
 
 ## Unnecessary yapping
 
-I know the library is inefficient and could be improved with a different algorithm. I might change it in the future, or maybe never. no clue, but i hope it is of use to someone.
+I know the library is inefficient and could be improved with a different algorithm. I might change it in the future, or maybe never. no clue, but I hope it is of use to someone.
