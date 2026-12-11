@@ -3,6 +3,11 @@ name = "img2asc"
 version = "0.5.0"
 edition = "2024"
 license = "Apache-2.0"
+description = "turn images into unicode block-character art"
+repository = "https://github.com/sunless2day/img2asc"
+readme = "README.md"
+keywords = ["ascii-art", "image", "terminal", "unicode"]
+categories = ["command-line-utilities", "multimedia::images"]
 
 [dependencies]
 image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp"] }
