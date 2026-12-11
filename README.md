@@ -12,18 +12,18 @@ it also ships a flexible (and barely documented) library that handles all the ma
 
 as always, you need the [Rust toolchain](https://rustup.rs/) installed on your machine.
 
-then just clone the repo and install it. make sure cargo's binary folder (usually `~/.cargo/bin`) is in your `$PATH`.
+then just install it from [crates.io](https://crates.io/crates/img2asc). make sure cargo's binary folder (usually `~/.cargo/bin`) is in your `$PATH`.
+
+```sh
+cargo install img2asc
+```
+
+or, if you want the latest unreleased changes, clone the repo and install it from source:
 
 ```sh
 git clone https://github.com/sunless2day/img2asc.git
 cd img2asc
 cargo install --path .
-```
-
-or you can just install it straight from this repo:
-
-```sh
-cargo install --git https://github.com/sunless2day/img2asc.git
 ```
 
 ---
@@ -59,7 +59,7 @@ in case anyone was interested in the library more than the CLI tool itself...
 add it to your project:
 
 ```sh
-cargo add --git https://github.com/sunless2day/img2asc
+cargo add img2asc
 ```
 
 then:
